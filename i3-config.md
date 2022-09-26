@@ -17,12 +17,14 @@ Install the `pulseaudio-alsa` package.
 # Media (music) controls
 _[click here, advanced users!](https://faq.i3wm.org/question/3747/enabling-multimedia-keys.1.html)_
 
+> `xmodmap` displays separate keys for play and pause, so we'll use `playerctl`'s `play-pause` command to toggle.
+
 Install the `playerctl` package.
 Write:
 ```
 # Media player controls
-bindsym XF86AudioPlay exec playerctl play
-bindsym XF86AudioPause exec playerctl pause
+bindsym XF86AudioPlay exec playerctl play-pause
+bindsym XF86AudioPause exec playerctl play-pause
 bindsym XF86AudioNext exec playerctl next
 bindsym XF86AudioPrev exec playerctl previous
 ```
