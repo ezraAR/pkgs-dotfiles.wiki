@@ -15,5 +15,6 @@ xprop WM_CLASS
 (Line of code under `opacity-rule = []`)
 Here, XY = opacity of window out of 100.
 ```
-"XY:class_g = 'WM_CLASS'
+"XY:class_g = 'WM_CLASS'",
+"80:class_g = 'Alacritty'",
 ```
