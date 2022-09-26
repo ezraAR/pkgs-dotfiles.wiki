@@ -32,5 +32,6 @@ bindsym XF86AudioPrev exec playerctl previous
 # Rofi (replacing dmenu)
 Install `rofi`
 ```
+# rofi
 bindsym $mod+d exec rofi -show drun
 ```
