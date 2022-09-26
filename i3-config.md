@@ -28,3 +28,9 @@ bindsym XF86AudioPause exec playerctl play-pause
 bindsym XF86AudioNext exec playerctl next
 bindsym XF86AudioPrev exec playerctl previous
 ```
+
+# Rofi (replacing dmenu)
+Install `rofi`
+```
+bindsym $mod+d exec rofi -show drun
+```
