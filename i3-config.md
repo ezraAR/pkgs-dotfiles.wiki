@@ -1,0 +1,1 @@
+This contains snippets of code for my `~/.i3/config`
